@@ -244,3 +244,7 @@ It is intended to make the completed project easier to understand and reproduce 
 The original project is complete.
 
 The repository was later organized to preserve the development history and provide a cleaner final implementation for documentation and portfolio use.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Data from outside sources keeps its original terms.
