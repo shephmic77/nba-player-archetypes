@@ -2,6 +2,8 @@
 
 A personal data science project exploring whether NBA players can be grouped into meaningful statistical archetypes using K-Means clustering.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=archetypes)
+
 Rather than relying only on traditional positions such as point guard, shooting guard, forward, and center, I wanted to see what types of player roles would emerge directly from player statistics.
 
 This repository also preserves the development of the project. The original scripts, experiments, and datasets are included alongside a cleaned final implementation.
